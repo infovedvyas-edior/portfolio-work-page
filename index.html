@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ved Vyas — Work</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="logo">Ved Vyas</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="work.html" class="active">Work</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- VERTICAL FILTERS -->
+  <div class="filters" id="filters">
+    <span class="filter-item active" data-filter="all">All</span>
+    <span class="filter-item" data-filter="commercial">Commercials</span>
+    <span class="filter-item" data-filter="music">Music Videos</span>
+    <span class="filter-item" data-filter="film">Film</span>
+  </div>
+
+  <!-- MAIN CANVAS -->
+  <div id="scroll-container">
+    <div id="world"></div>
+  </div>
+
+  <!-- HOVER TOOLTIP -->
+  <div id="tooltip">
+    <div id="tt-title"></div>
+    <div id="tt-sub"></div>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox">
+    <div id="lb-close">&#x2715;</div>
+    <img id="lb-img" src="" alt="" />
+    <div id="lb-info">
+      <div id="lb-title"></div>
+      <div id="lb-sub"></div>
+    </div>
+  </div>
+
+  <script src="projects.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
